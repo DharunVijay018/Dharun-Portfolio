@@ -1,0 +1,5 @@
+# Replace YOUR-CUSTOM-DOMAIN.example with your actual domain prior to deployment
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-CUSTOM-DOMAIN.example/sitemap.xml

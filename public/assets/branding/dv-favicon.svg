@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DV Monogram">
+  <rect width="64" height="64" fill="#0B0C0E" />
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#262930" stroke-width="1.5" />
+  <!-- Signal red architectural corner accent -->
+  <rect x="2" y="2" width="12" height="3" fill="#E0443D" />
+  <rect x="2" y="2" width="3" height="12" fill="#E0443D" />
+  <!-- Geometric D -->
+  <path
+    d="M14 19H23.5C29.8 19 33.5 23.2 33.5 32C33.5 40.8 29.8 45 23.5 45H14V19ZM19.2 23.6V40.4H23.1C26.4 40.4 28.2 38.1 28.2 32C28.2 25.9 26.4 23.6 23.1 23.6H19.2Z"
+    fill="#F2F0EA"
+  />
+  <!-- Geometric V -->
+  <path
+    d="M34.2 19H39.8L44.2 37.6L48.6 19H54L46.9 45H41.4L34.2 19Z"
+    fill="#F2F0EA"
+  />
+  <!-- Precision red terminal marker -->
+  <rect x="49" y="42" width="5" height="3" fill="#E0443D" />
+</svg>
