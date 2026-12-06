@@ -66,6 +66,6 @@ This project is a static frontend SPA requiring **no environment variables**. Bu
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
 - **Routing:** SPA fallback rewrites all routes to `/index.html`.
-- **Live Website URL:** *Pending initial Vercel production deployment.*
+- **Live Website URL:** [https://dharun-portfolio-theta.vercel.app](https://dharun-portfolio-theta.vercel.app)
 
 Automatic future deployments trigger automatically via Vercel's GitHub integration on pushes to `main` (production) and pull-request/feature branches (preview deployments).
